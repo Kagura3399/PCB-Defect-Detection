@@ -1,0 +1,5 @@
+Group,TP,FP,FN,Overall_Match
+A_Original,1449,108,120,True
+B_Gaussian,1436,84,133,True
+C_CLAHE,1414,114,155,True
+D_Combined,1420,116,149,True

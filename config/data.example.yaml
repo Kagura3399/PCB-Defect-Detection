@@ -1,0 +1,14 @@
+# Copy to dataset_final/data.yaml and set this to the actual absolute path of dataset_final.
+path: /absolute/path/to/dataset_final
+train: train/images
+val: valid/images
+test: test/images
+nc: 7
+names:
+  - Short_circuit
+  - damged
+  - lack_of_part
+  - miss_welding
+  - redundant
+  - slug
+  - spillover

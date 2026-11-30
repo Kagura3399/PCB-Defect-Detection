@@ -1,0 +1,4 @@
+Split,V3_Images,Final_Images,Ratio,Allocation_Blocks
+train,3515,3518,0.7995454545454546,728
+valid,445,442,0.10045454545454545,86
+test,440,440,0.1,88

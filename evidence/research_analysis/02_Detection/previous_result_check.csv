@@ -1,0 +1,5 @@
+Group,Images_New,GT_Instances_New,Predictions_New,TP_New,FP_New,FN_New,Wrong_Class_New,Unmatched_FP_New,Unmatched_FN_New,Micro_Precision,Micro_Recall,Images_Previous,GT_Instances_Previous,Predictions_Previous,TP_Previous,FP_Previous,FN_Previous,Wrong_Class_Previous,Unmatched_FP_Previous,Unmatched_FN_Previous,Images_Match,GT_Instances_Match,Predictions_Match,TP_Match,FP_Match,FN_Match,Wrong_Class_Match,Unmatched_FP_Match,Unmatched_FN_Match
+A_Original,440,1569,1557,1449,108,120,3,105,117,0.930635838150289,0.9235181644359465,440,1569,1557,1449,108,120,3,105,117,True,True,True,True,True,True,True,True,True
+B_Gaussian,440,1569,1520,1436,84,133,3,81,130,0.9447368421052632,0.9152326322498406,440,1569,1520,1436,84,133,3,81,130,True,True,True,True,True,True,True,True,True
+C_CLAHE,440,1569,1528,1414,114,155,3,111,152,0.925392670157068,0.9012109623964308,440,1569,1528,1414,114,155,3,111,152,True,True,True,True,True,True,True,True,True
+D_Combined,440,1569,1536,1420,116,149,3,113,146,0.9244791666666666,0.9050350541746335,440,1569,1536,1420,116,149,3,113,146,True,True,True,True,True,True,True,True,True

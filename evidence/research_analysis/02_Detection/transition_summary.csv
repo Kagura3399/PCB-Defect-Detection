@@ -1,0 +1,4 @@
+Group,TP_to_TP,TP_to_FN,FN_to_TP,FN_to_FN
+B_Gaussian,1413,36,23,97
+C_CLAHE,1391,58,23,97
+D_Combined,1382,67,38,82

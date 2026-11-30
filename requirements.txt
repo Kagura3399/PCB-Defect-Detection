@@ -1,0 +1,19 @@
+# Application and experiment dependencies. See docs/REPRODUCIBILITY.md for the
+# original recorded versions and CUDA installation notes.
+ultralytics==8.4.215
+torch==2.6.0
+torchvision==0.21.0
+opencv-python
+numpy
+pandas
+matplotlib
+scipy
+scikit-image
+scikit-learn
+statsmodels
+PyYAML
+streamlit
+Pillow
+openai
+python-dotenv
+reportlab

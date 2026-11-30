@@ -1,0 +1,4 @@
+Comparison,Query_Images,Same_Source_Images,Same_Group_Images,Identical_File_Images,Identical_Pixel_Images,pHash_LE4_Images,pHash_LE8_Images,pHash_LE12_Images,Flagged_Images,Flagged_Ratio,Critical_Pairs,Critical_Images,High_Pairs,High_Images,Medium_Pairs,Medium_Images,Low_Pairs,Low_Images
+train_vs_valid,442,0,0,0,0,7,38,146,38,0.08597285067873303,0,0,0,0,298,89,599,81
+train_vs_test,440,0,0,0,0,14,64,170,64,0.14545454545454545,0,0,0,0,512,108,662,101
+valid_vs_test,440,0,0,0,0,3,12,67,12,0.02727272727272727,0,0,0,0,70,20,179,57

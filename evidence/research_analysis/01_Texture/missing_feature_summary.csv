@@ -1,0 +1,5 @@
+Group,Contrast,Dissimilarity,Homogeneity,Energy,Correlation,Entropy,Sobel,Laplacian
+A_Original,0,0,0,0,0,0,0,0
+B_Gaussian,0,0,0,0,0,0,0,0
+C_CLAHE,0,0,0,0,0,0,0,0
+D_Combined,0,0,0,0,0,0,0,0
